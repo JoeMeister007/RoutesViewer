@@ -1,0 +1,1 @@
+import"../chunks/DsnmJJEf.js";import"../chunks/DDLhxTd2.js";import{f as t,R as s,b as e,$ as i}from"../chunks/c1oHm4i2.js";var m=t('<meta name="description" content="A neutered Wordle clone written in SvelteKit" class="svelte-115oxdy"/>'),l=t('<h1 class="svelte-115oxdy">Hi</h1>');function v(o){var a=l();s(r=>{var n=m();i.title="Sverdle",e(r,n)}),e(o,a)}export{v as component};

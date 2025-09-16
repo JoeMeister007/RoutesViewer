@@ -1,0 +1,5 @@
+import{d as i}from"../chunks/CGnqqWeI.js";import"../chunks/DsnmJJEf.js";import"../chunks/DDLhxTd2.js";import{f as t,R as p,b as e,$ as s}from"../chunks/c1oHm4i2.js";const d=i,l=!0,f=Object.freeze(Object.defineProperty({__proto__:null,csr:d,prerender:l},Symbol.toStringTag,{value:"Module"}));var c=t('<meta name="description" content="About this app"/>'),v=t(`<div class="text-column"><h1>About this app</h1> <p>This is a <a href="https://svelte.dev/docs/kit">SvelteKit</a> app. You can make your own by typing
+		the following into your command line and following the prompts:</p> <pre>npx sv create</pre> <p>The page you're looking at is purely static HTML, with no client-side interactivity needed.
+		Because of that, we don't need to load any JavaScript. Try viewing the page's source, or opening
+		the devtools network panel and reloading.</p> <p>The <a href="/sverdle">Sverdle</a> page illustrates SvelteKit's data loading and form handling. Try
+		using it with JavaScript disabled!</p></div>`);function y(o){var a=v();p(n=>{var r=c();s.title="About",e(n,r)}),e(o,a)}export{y as component,f as universal};
